@@ -1,0 +1,86 @@
+/* -------------------------- */
+/* 1. Corps de la page        */
+/* -------------------------- */
+body {
+  background-color: rgb(213, 213, 169);      /* couleur de fond douce pour la page */
+  font-family: Arial, sans-serif; /* police agréable à lire */
+  margin: 0;                    /* supprime les marges par défaut */
+  padding: 0;
+}
+
+/* -------------------------- */
+/* 2. Entête                  */
+/* -------------------------- */
+header {
+  background-color: rgb(184, 150, 209); /* couleur harmonieuse */
+  padding: 0px;
+  text-align:center;                  /* centre tout le contenu du header */
+}
+
+h1 {
+  color: rgb(17, 213, 177); /* couleur du titre */
+  font-size: 100px;          /* taille du titre */
+  margin: 0;                /* supprime l’espace par défaut autour du h1 */
+}
+
+/* -------------------------- */
+/* 3. Conteneur principal     */
+/* -------------------------- */
+main {
+  display: flex;                /* active Flexbox */
+  flex-direction: column;       /* empile les éléments verticalement (mobile-first) */
+  justify-content: center;      /* centre le contenu sur l’axe principal */
+  align-items: center;          /* centre le contenu horizontalement */
+  gap: 20px;                    /* espace entre image, texte et lien */
+  margin: 30px;                 /* espace autour du main */
+  color: black;                 /* couleur du texte */
+  font-size: 20px;              /* taille du texte */
+}
+
+/* 3.a Image */
+img {
+  width: 300px;      /* réduit la taille de l’image */
+  height: auto;      /* garde les proportions */
+  display: block;    
+  border-radius: 10px; /* coins légèrement arrondis */
+}
+
+/* 3.b Texte */
+main section {
+  max-width: 600px;  /* limite la largeur pour une lecture facile */
+  text-align: justify; /* texte justifié pour un rendu propre */
+}
+
+/* 3.c Lien */
+main a {
+  color: rgb(55, 151, 229);
+  text-decoration: none;       /* enlève le soulignement */
+  font-weight: bold;           /* rend le texte plus visible */
+}
+
+/* -------------------------- */
+/* 4. Pied de page            */
+/* -------------------------- */
+footer {
+  background-color: rgb(184, 150, 209);
+  text-align: right;
+  padding: 10px;
+  margin-top: 10px;
+  color: rgb(17, 213, 177);
+  font-size: 14px; /* plus petit pour le footer */
+}
+
+/* -------------------------- */
+/* 5. Responsive Design       */
+/* -------------------------- */
+/* Sur écran large, on met image + texte côte à côte */
+@media (min-width: 768px) {
+  main {
+    flex-direction: row;      /* passe en ligne */
+    align-items: flex-start;  /* aligne le texte et l’image sur le haut */
+  }
+  
+  main section {
+    text-align: left;         /* texte aligné à gauche sur desktop */
+  }
+}
